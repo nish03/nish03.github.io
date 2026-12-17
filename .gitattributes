@@ -1,2 +1,5 @@
 *.pptx filter=lfs diff=lfs merge=lfs -text
 *.pdf filter=lfs diff=lfs merge=lfs -text
+
+# Files served by GitHub Pages must be stored as normal Git files (Pages cannot serve LFS)
+assets/docs/*.pdf -filter -diff -merge binary
