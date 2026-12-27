@@ -284,3 +284,33 @@ footer.site {
 .hobby p { margin: 0; font-size: .93rem; color: var(--muted); }
 .hobby.highlight { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), var(--shadow); }
 .hobby.highlight p b { color: var(--text); }
+
+/* ---------- YouTube ---------- */
+.pill.youtube i { color: #ff0033; }
+.yt-channel { display: flex; gap: 22px; padding: 24px; align-items: center; }
+.yt-badge { width: 76px; height: 76px; border-radius: 50%; background: #ff0033; color: #fff; display: grid; place-items: center; font-size: 2.2rem; flex: none; }
+.yt-info h3 { font-family: "Inter", sans-serif; font-size: 1.15rem; font-weight: 600; margin-bottom: 4px; }
+.yt-info p { margin: 0 0 12px; max-width: 64ch; }
+.yt-btns a.yt-subscribe { background: #ff0033; border-color: #ff0033; color: #fff; font-weight: 600; padding: 6px 14px; }
+.yt-btns a.yt-subscribe:hover { background: #e0002d; color: #fff; }
+.yt-btns a { padding: 6px 14px; font-size: .88rem; }
+.yt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 14px; }
+.yt-video { overflow: hidden; display: flex; flex-direction: column; color: var(--text); }
+.yt-video:hover { text-decoration: none; border-color: var(--accent); }
+.yt-thumb { position: relative; aspect-ratio: 16/9; background: var(--surface-2) center/cover no-repeat; display: grid; place-items: center; }
+.yt-thumb i { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,0,51,.92); color: #fff; display: grid; place-items: center; font-size: 1rem; }
+.yt-video span { padding: 10px 12px 12px; font-size: .93rem; font-weight: 500; line-height: 1.4; }
+@media (max-width: 600px) { .yt-channel { flex-direction: column; align-items: flex-start; } }
+
+/* Brand-coloured icons in the hero buttons */
+.pill[data-brand="cv"] i { color: #e8710a; }
+.pill[data-brand="tud"] i { color: #00305d; }
+.pill[data-brand="scholar"] i { color: #4285f4; }
+.pill[data-brand="github"] i { color: #181717; }
+.pill[data-brand="linkedin"] i { color: #0a66c2; }
+.pill[data-brand="x"] i { color: #000; }
+.pill[data-brand="rg"] i { color: #00ccbb; }
+[data-theme="dark"] .pill[data-brand="tud"] i { color: #6fa8dc; }
+[data-theme="dark"] .pill[data-brand="github"] i,
+[data-theme="dark"] .pill[data-brand="x"] i { color: #fff; }
+[data-theme="dark"] .pill[data-brand="linkedin"] i { color: #3d8fe0; }
